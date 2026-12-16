@@ -1,0 +1,423 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>UEW semester guide</title>
+<meta name="claude:search" content="A 12-week study guide for a three-month university semester, written for students at the University of Education, Winneba (UEW). Pick your semester start date to see the current week, tick off weekly tasks, plan study hours per course, and read study methods and an exam checklist. Also called semester study plan or revision timetable.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: full-bleed deep-green hero with the week finder, then a light page with numbered month sections, week cards with progress, planner, methods and exam checklists. */
+:root {
+  --bg: #f0f3f0;
+  --surface: #ffffff;
+  --ink: #0f1c14;
+  --muted: #596860;
+  --line: #dde5de;
+  --accent: #1b6a44;
+  --accent-ink: #ffffff;
+  --accent-soft: #e2efe7;
+  --gold: #a87a1f;
+  --gold-soft: #f6ecd2;
+  --band: #0c2619;
+  --band-2: #17432f;
+  --band-ink: #eef5f0;
+  --band-muted: #a7c0b1;
+  --shadow: 0 1px 2px rgba(15,28,20,.05), 0 14px 30px -18px rgba(15,28,20,.28);
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #08110c; --surface: #101c15; --ink: #e8f1ea; --muted: #92a79a; --line: #213227;
+    --accent: #62d396; --accent-ink: #08110c; --accent-soft: #16301f; --gold: #dcae54; --gold-soft: #32290f;
+    --band: #07180f; --band-2: #12372a; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 14px 30px -18px rgba(0,0,0,.7);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #08110c; --surface: #101c15; --ink: #e8f1ea; --muted: #92a79a; --line: #213227;
+  --accent: #62d396; --accent-ink: #08110c; --accent-soft: #16301f; --gold: #dcae54; --gold-soft: #32290f;
+  --band: #07180f; --band-2: #12372a; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 14px 30px -18px rgba(0,0,0,.7);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.6; padding-bottom: 64px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.eyebrow { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.16em; font-weight: 600; color: var(--gold); }
+button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 9px 16px; }
+button:hover { border-color: var(--accent); }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+button.quiet { border-color: transparent; color: var(--muted); padding: 4px 8px; font-size: 0.85rem; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+input[type=text], input[type=number], input[type=date] { font: inherit; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-width: 0; }
+label.l { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 600; margin-bottom: 5px; }
+
+/* hero band */
+.band {
+  color: var(--band-ink);
+  background:
+    radial-gradient(760px 380px at 88% -8%, rgba(220,174,84,.26), transparent 62%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 1px, transparent 1px 72px),
+    linear-gradient(165deg, var(--band-2), var(--band) 70%);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 56px);
+  padding-bottom: 56px;
+  border-bottom: 3px solid var(--gold);
+}
+.inner, .wrap { max-width: 980px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+.hero { display: flex; flex-direction: column; gap: 34px; }
+.hero h1 { font-family: var(--font-serif); font-weight: 500; font-size: clamp(2.5rem, 7vw, 4.4rem); line-height: 1.02; letter-spacing: -0.025em; margin-top: 14px; }
+.hero h1 em { font-style: italic; color: #e3b95e; }
+.lead { color: var(--band-muted); max-width: 56ch; margin-top: 18px; font-size: 1.08rem; }
+.facts { list-style: none; margin: 26px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 28px; }
+.facts li { color: var(--band-muted); font-size: 0.92rem; }
+.facts b { font-family: var(--font-serif); font-weight: 500; font-size: 1.9rem; color: var(--band-ink); margin-right: 6px; letter-spacing: -0.02em; }
+.finder { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 20px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: 18px; padding: 22px; backdrop-filter: blur(6px); }
+.finder label.l { color: var(--band-muted); }
+.finder input[type=date] { background: rgba(0,0,0,.28); color: var(--band-ink); border-color: rgba(255,255,255,.2); color-scheme: dark; width: 100%; }
+.finder .rule { color: var(--band-muted); }
+.finder .now { display: flex; flex-direction: column; gap: 6px; justify-content: center; }
+.finder .now b { font-family: var(--font-serif); font-weight: 500; font-size: 2.5rem; line-height: 1.05; letter-spacing: -0.02em; }
+.finder .now span { color: var(--band-muted); }
+.finder .bar { background: rgba(255,255,255,.16); }
+.finder .bar i { background: #e3b95e; }
+.overall { display: flex; flex-direction: column; gap: 6px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); }
+.overall .pct { font-family: var(--font-serif); font-size: 1.5rem; color: var(--band-ink); }
+.overall .pct .rule { font-family: var(--font-body); font-size: 0.9rem; }
+.bar { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; margin-top: 6px; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 99px; transition: width 0.35s; }
+
+/* body sections */
+.wrap { padding-top: 56px; display: flex; flex-direction: column; gap: 64px; }
+#phases { display: flex; flex-direction: column; gap: 56px; counter-reset: ph; }
+.phase { display: flex; flex-direction: column; gap: 22px; counter-increment: ph; }
+.phase-head { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 20px; align-items: center; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.phase-head::before { content: counter(ph, decimal-leading-zero); grid-row: 1 / span 2; font-family: var(--font-serif); font-size: clamp(3rem, 9vw, 4.6rem); line-height: 1; color: var(--gold); font-weight: 400; letter-spacing: -0.03em; }
+.phase-head h2 { font-family: var(--font-serif); font-weight: 500; font-size: clamp(1.45rem, 4vw, 2rem); letter-spacing: -0.02em; line-height: 1.15; }
+.phase-head p { color: var(--muted); margin-top: 4px; }
+.weeks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.week { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; min-width: 0; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow); position: relative; }
+.week.current { border-color: var(--gold); box-shadow: 0 0 0 3px var(--gold-soft), var(--shadow); }
+.week-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.week h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.35rem; letter-spacing: -0.015em; }
+.tag { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+.tag.gold { background: var(--gold-soft); color: var(--gold); }
+.dates { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.goal { color: var(--muted); font-size: 0.93rem; }
+.wk-bar { height: 4px; background: var(--line); border-radius: 99px; overflow: hidden; }
+.wk-bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width 0.3s; }
+ul.check { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+ul.check li { display: flex; gap: 10px; align-items: flex-start; }
+ul.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--accent); flex: none; }
+ul.check label { cursor: pointer; overflow-wrap: anywhere; }
+ul.check input:checked + label { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--gold); }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 16px; min-width: 0; box-shadow: var(--shadow); }
+.panel h2, .wrap > section > h2 { font-family: var(--font-serif); font-weight: 500; font-size: 1.7rem; letter-spacing: -0.02em; line-height: 1.15; }
+.add { display: grid; grid-template-columns: minmax(0, 1fr) 110px auto; gap: 10px; align-items: end; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 11px 10px; border-bottom: 1px solid var(--line); }
+th { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+td.num, th.num { text-align: right; }
+tfoot td { font-weight: 700; border-bottom: 0; font-family: var(--font-serif); font-size: 1.15rem; color: var(--gold); }
+.rule { color: var(--muted); font-size: 0.9rem; }
+.routine { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.slot { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 12px; padding: 16px 18px; box-shadow: var(--shadow); }
+.slot b { display: block; font-family: var(--font-display); margin-bottom: 4px; }
+.slot span { color: var(--muted); font-size: 0.9rem; }
+.methods { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+.method { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow); }
+.method h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.2rem; }
+.method p { color: var(--muted); font-size: 0.93rem; }
+.method .how { color: var(--accent); font-weight: 500; }
+.cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.foot { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 18px; }
+
+@media (max-width: 720px) {
+  .band { padding-top: calc(env(safe-area-inset-top, 0px) + 36px); padding-bottom: 36px; }
+  .finder, .weeks, .cols { grid-template-columns: minmax(0, 1fr); }
+  .wrap { padding-top: 40px; gap: 48px; }
+  .add { grid-template-columns: minmax(0, 1fr) 90px; }
+  .add button { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { .bar i, .wk-bar i { transition: none; } }
+</style>
+
+<header class="band"><div class="inner hero">
+    <div>
+      <p class="eyebrow">University of Education, Winneba</p>
+      <h1>UEW semester <em>study guide</em></h1>
+      <p class="lead">A 12-week plan for one semester, for any programme and any campus. Set your start date, follow the week you are in, and tick off each task as you finish it.</p>
+      <ul class="facts"><li><b>12</b>weeks</li><li><b>3</b>phases</li><li><b>58</b>checklist tasks</li></ul>
+    </div>
+    <div class="finder">
+      <div>
+        <label class="l" for="startDate">Lectures start on</label>
+        <input type="date" id="startDate">
+        <p class="rule" style="margin-top:10px">Use the date from your department's calendar. Your progress saves on this device.</p>
+      </div>
+      <div class="now" id="now" aria-live="polite">
+        <span>Pick your start date to see your current week.</span>
+      </div>
+      <div class="overall" style="grid-column: 1 / -1">
+        <div class="pct"><span id="pct">0%</span> <span class="rule" style="font-family:var(--font-body);font-weight:400">of the semester checklist done</span></div>
+        <div class="bar" aria-hidden="true"><i id="overallBar"></i></div>
+      </div>
+    </div>
+  </div></header>
+
+<div class="wrap">
+  <main id="phases"></main>
+
+  <section class="panel" aria-labelledby="h-planner">
+    <div>
+      <h2 id="h-planner">How many hours should I study?</h2>
+      <p class="rule" style="margin-top:6px">Add each course and its credit hours. A common rule is about 2 hours of your own study each week for every credit hour, on top of lectures.</p>
+    </div>
+    <form class="add" id="courseForm">
+      <div><label class="l" for="cName">Course</label><input type="text" id="cName" placeholder="e.g. EDF 251 Educational Psychology" maxlength="60" style="width:100%"></div>
+      <div><label class="l" for="cCredit">Credit hours</label><input type="number" id="cCredit" min="1" max="6" value="3" style="width:100%"></div>
+      <button type="submit" class="primary">Add course</button>
+    </form>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Course</th><th class="num">Credits</th><th class="num">Study hrs / week</th><th></th></tr></thead>
+        <tbody id="courseRows"></tbody>
+        <tfoot><tr><td>Total</td><td class="num" id="totCredits">0</td><td class="num" id="totHours">0</td><td></td></tr></tfoot>
+      </table>
+    </div>
+    <p class="rule" id="courseNote"></p>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:14px" aria-labelledby="h-routine">
+    <h2 id="h-routine">A weekly routine that works</h2>
+    <div class="routine">
+      <div class="slot"><b>Mon to Fri, before lectures</b><span>20 to 30 minutes to read the next topic and note questions.</span></div>
+      <div class="slot"><b>Mon to Fri, evening</b><span>Two focused blocks of 45 to 60 minutes. Take a 10 minute break between them.</span></div>
+      <div class="slot"><b>Saturday morning</b><span>Weekly review. Rewrite notes, test yourself, do past questions.</span></div>
+      <div class="slot"><b>Sunday</b><span>Rest first. In the evening, list the week's deadlines and plan your blocks.</span></div>
+    </div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:14px" aria-labelledby="h-methods">
+    <h2 id="h-methods">Study methods that work</h2>
+    <div class="methods">
+      <div class="method"><h3>Active recall</h3><p>Close your notes and write down everything you remember. Then check what you missed.</p><p class="how">Do this after every lecture topic.</p></div>
+      <div class="method"><h3>Spaced revision</h3><p>Review a topic the next day, then after 3 days, 1 week and 2 weeks. Short, repeated reviews beat one long night.</p></div>
+      <div class="method"><h3>Past questions</h3><p>Ask your seniors, your department and the library. Practise under time, then mark yourself honestly.</p></div>
+      <div class="method"><h3>Study group</h3><p>Meet 3 to 5 classmates once a week. Each person explains one topic. If you can teach it, you know it.</p></div>
+      <div class="method"><h3>25 and 5 focus blocks</h3><p>Study for 25 minutes with your phone away, then rest for 5. After four rounds, rest for 15 to 20.</p></div>
+      <div class="method"><h3>One-page summaries</h3><p>Shrink each topic to a page of key points, formulas and examples. These become your final revision sheets.</p></div>
+    </div>
+  </section>
+
+  <section class="cols" aria-label="Exam preparation">
+    <div class="panel">
+      <h2>Before the exams</h2>
+      <ul class="check" id="examBefore"></ul>
+    </div>
+    <div class="panel">
+      <h2>On exam day</h2>
+      <ul class="check" id="examDay"></ul>
+    </div>
+  </section>
+
+  <p class="foot">Departments and campuses set their own dates for quizzes, mid-semester tests and exams. Confirm them with your course lecturers and your department notice board, then adjust this plan to match.</p>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function load(k, f) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch (e) { return f; } }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+  var PHASES = [
+    { name: "Month 1: Settle in and build the base", blurb: "Weeks 1 to 4. Get organised early and stay on top of every lecture.", weeks: [
+      { n: 1, goal: "Get everything you need in one place.", items: [
+        "Collect the course outline for every course",
+        "Copy your lecture timetable and note each venue",
+        "Set up one notebook or folder per course",
+        "Write your weekly study timetable and stick it where you see it"] },
+      { n: 2, goal: "Build the habit of preparing before class.", items: [
+        "Read the next topic before each lecture",
+        "Start a summary sheet for each course",
+        "Form a study group of 3 to 5 serious classmates",
+        "Put all quiz and assignment dates in one calendar"] },
+      { n: 3, goal: "Review every week so nothing piles up.", items: [
+        "Do a 1 hour review per course on Saturday",
+        "Start flashcards for definitions, formulas and dates",
+        "Visit a lecturer in office hours about anything unclear",
+        "Begin your first assignment, even if the deadline is far"] },
+      { n: 4, goal: "Check your progress after the first month.", items: [
+        "Compare your notes with the course outline and list gaps",
+        "Catch up on missed lectures with a classmate's notes",
+        "Answer your first practice questions",
+        "Plan the next month's study blocks"] }
+    ]},
+    { name: "Month 2: Go deeper and test yourself", blurb: "Weeks 5 to 8. Move from reading to recalling, and prepare for mid-semester tests.", weeks: [
+      { n: 5, goal: "Switch from rereading to testing yourself.", items: [
+        "Use active recall on every topic covered so far",
+        "Get past questions for each course",
+        "Attempt two past questions under time",
+        "Keep up your weekly group session"] },
+      { n: 6, goal: "Prepare for mid-semester tests and quizzes.", items: [
+        "List every topic that can be examined",
+        "Make a one-page summary for each topic",
+        "Take a mock quiz in a quiet place",
+        "Sleep at least 7 hours before any test"], tag: "Tests may start" },
+      { n: 7, goal: "Sit your tests, then learn from them.", items: [
+        "Confirm test dates and venues with your lecturers",
+        "After each test, write down the questions you lost marks on",
+        "Ask for feedback where it is offered",
+        "Rest for one evening, then reset your plan"], tag: "Tests may start" },
+      { n: 8, goal: "Fix weak areas and hand in your work.", items: [
+        "Revisit the topics where you lost marks",
+        "Submit assignments and term papers on time",
+        "Update your summary sheets",
+        "Do one past question per course"] }
+    ]},
+    { name: "Month 3: Revise and sit your exams", blurb: "Weeks 9 to 12. Cover the full syllabus, practise under exam conditions, then perform.", weeks: [
+      { n: 9, goal: "Make sure you have covered the whole syllabus.", items: [
+        "Tick off every topic on each course outline",
+        "Finish any topic you skipped",
+        "Turn your summary sheets into short revision notes",
+        "Rank your courses from hardest to easiest"] },
+      { n: 10, goal: "Practise under real exam conditions.", items: [
+        "Do one timed past paper per course",
+        "Mark each paper and fix every mistake",
+        "Spend extra time on your hardest course",
+        "Revise with the 1, 3, 7 and 14 day cycle"] },
+      { n: 11, goal: "Final revision and exam logistics.", items: [
+        "Confirm your exam timetable and venues",
+        "Check that your student ID and index number are ready",
+        "Discuss the hardest topics with your group",
+        "Do a light review of your one-page summaries"] },
+      { n: 12, goal: "Exam period. Stay calm and consistent.", items: [
+        "Plan one revision block for each exam day",
+        "Eat, drink water and sleep properly",
+        "Do a light review the night before, then stop",
+        "After each paper, rest and move on to the next"], tag: "Exams" }
+    ]}
+  ];
+  var EXAM_BEFORE = [
+    "Find out the exam format for each course (essay, objective, or both)",
+    "Finish at least one timed past paper per course",
+    "Know your exam timetable, venue and seat rules",
+    "Clear any outstanding fees or documents that could block your index number",
+    "Prepare pens, pencils, calculator and water the day before"
+  ];
+  var EXAM_DAY = [
+    "Arrive at least 30 minutes early",
+    "Bring your student ID and index number",
+    "Read the whole paper and instructions for the first 10 minutes",
+    "Answer the questions you know best first",
+    "Watch the clock and leave a few minutes to check your work"
+  ];
+
+  var done = load("uew-done", {});
+  var startDate = load("uew-start", "");
+  var allIds = [], weekCards = [];
+
+  function addDays(d, n) { var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
+  function fmtDate(d) { return d.toLocaleDateString("en-GB", { day: "numeric", month: "short" }); }
+  function parseDate(s) { if (!s) return null; var p = s.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
+
+  function checkItem(id, text) {
+    var li = document.createElement("li");
+    var cb = document.createElement("input"); cb.type = "checkbox"; cb.id = id; cb.checked = !!done[id];
+    var lb = document.createElement("label"); lb.htmlFor = id; lb.textContent = text;
+    cb.addEventListener("change", function () { if (cb.checked) done[id] = 1; else delete done[id]; save("uew-done", done); progress(); });
+    li.appendChild(cb); li.appendChild(lb); allIds.push(id); return li;
+  }
+  function currentWeek() {
+    var s = parseDate(startDate); if (!s) return 0;
+    var diff = Math.floor((new Date() - s) / 86400000);
+    return diff < 0 ? -1 : Math.floor(diff / 7) + 1;
+  }
+  function render() {
+    var root = $("phases"); root.innerHTML = ""; allIds = []; weekCards = [];
+    var cw = currentWeek(), s = parseDate(startDate);
+    PHASES.forEach(function (ph) {
+      var sec = document.createElement("section"); sec.className = "phase";
+      var head = document.createElement("div"); head.className = "phase-head";
+      var h = document.createElement("h2"); h.textContent = ph.name;
+      var bl = document.createElement("p"); bl.textContent = ph.blurb;
+      head.appendChild(h); head.appendChild(bl); sec.appendChild(head);
+      var grid = document.createElement("div"); grid.className = "weeks";
+      ph.weeks.forEach(function (w) {
+        var card = document.createElement("article"); card.className = "week" + (cw === w.n ? " current" : "");
+        var top = document.createElement("div"); top.className = "week-top";
+        var t = document.createElement("h3"); t.textContent = "Week " + w.n; top.appendChild(t);
+        var right = document.createElement("div");
+        if (w.tag) { var tg = document.createElement("span"); tg.className = "tag gold"; tg.textContent = w.tag; right.appendChild(tg); right.appendChild(document.createTextNode(" ")); }
+        if (cw === w.n) { var cur = document.createElement("span"); cur.className = "tag"; cur.textContent = "This week"; right.appendChild(cur); right.appendChild(document.createTextNode(" ")); }
+        if (s) { var dt = document.createElement("span"); dt.className = "dates"; dt.textContent = fmtDate(addDays(s, (w.n - 1) * 7)) + " to " + fmtDate(addDays(s, w.n * 7 - 3)); right.appendChild(dt); }
+        top.appendChild(right); card.appendChild(top);
+        var g = document.createElement("p"); g.className = "goal"; g.textContent = w.goal; card.appendChild(g);
+        var ul = document.createElement("ul"); ul.className = "check";
+        w.items.forEach(function (it, i) { ul.appendChild(checkItem("w" + w.n + "-" + i, it)); });
+        var wb = document.createElement("div"); wb.className = "wk-bar"; wb.setAttribute("aria-hidden", "true"); var wbi = document.createElement("i"); wb.appendChild(wbi); card.insertBefore(wb, ul);
+        weekCards.push({ fill: wbi, n: w.n, total: w.items.length });
+        card.appendChild(ul); grid.appendChild(card);
+      });
+      sec.appendChild(grid); root.appendChild(sec);
+    });
+    var eb = $("examBefore"), ed = $("examDay"); eb.innerHTML = ""; ed.innerHTML = "";
+    EXAM_BEFORE.forEach(function (t, i) { eb.appendChild(checkItem("eb-" + i, t)); });
+    EXAM_DAY.forEach(function (t, i) { ed.appendChild(checkItem("ed-" + i, t)); });
+    progress(); drawNow();
+  }
+  function progress() {
+    var n = allIds.filter(function (id) { return done[id]; }).length;
+    var p = allIds.length ? Math.round(n / allIds.length * 100) : 0;
+    weekCards.forEach(function (wc) { var c = 0; for (var i = 0; i < wc.total; i++) if (done["w" + wc.n + "-" + i]) c++; wc.fill.style.width = (c / wc.total * 100) + "%"; });
+    $("pct").textContent = p + "%"; $("overallBar").style.width = p + "%";
+  }
+  function drawNow() {
+    var el = $("now"), cw = currentWeek();
+    if (!startDate) { el.innerHTML = "<span>Pick your start date to see your current week.</span>"; return; }
+    if (cw < 0) { var d = Math.ceil((parseDate(startDate) - new Date()) / 86400000); el.innerHTML = "<b>Starts in " + d + " day" + (d === 1 ? "" : "s") + "</b><span>Use the time to get your course outlines and set up your folders.</span>"; return; }
+    if (cw > 12) { el.innerHTML = "<b>Semester over</b><span>Well done. Pick a new start date for your next semester.</span>"; return; }
+    var phase = cw <= 4 ? "Month 1" : cw <= 8 ? "Month 2" : "Month 3";
+    el.innerHTML = "<b>Week " + cw + " of 12</b><span>" + phase + "</span><div class=\"bar\" aria-hidden=\"true\"><i style=\"width:" + Math.round(cw / 12 * 100) + "%\"></i></div>";
+  }
+  $("startDate").value = startDate;
+  $("startDate").addEventListener("change", function () { startDate = $("startDate").value; save("uew-start", startDate); render(); });
+
+  /* course planner */
+  var courses = load("uew-courses", [
+    { n: "Example: Educational Psychology", c: 3 },
+    { n: "Example: Introduction to Statistics", c: 3 },
+    { n: "Example: Communication Skills", c: 2 }
+  ]);
+  function drawCourses() {
+    var body = $("courseRows"); body.innerHTML = ""; var tc = 0;
+    courses.forEach(function (c, i) {
+      tc += c.c;
+      var tr = document.createElement("tr");
+      var a = document.createElement("td"); a.textContent = c.n;
+      var b = document.createElement("td"); b.className = "num"; b.textContent = c.c;
+      var h = document.createElement("td"); h.className = "num"; h.textContent = c.c * 2;
+      var x = document.createElement("td"); x.className = "num";
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "quiet"; btn.textContent = "Remove";
+      btn.addEventListener("click", function () { courses.splice(i, 1); save("uew-courses", courses); drawCourses(); });
+      x.appendChild(btn);
+      tr.appendChild(a); tr.appendChild(b); tr.appendChild(h); tr.appendChild(x); body.appendChild(tr);
+    });
+    $("totCredits").textContent = tc; $("totHours").textContent = tc * 2;
+    var perDay = tc * 2 / 6;
+    $("courseNote").textContent = tc ? "That is about " + (Math.round(perDay * 10) / 10) + " hours of self-study a day across six days, with Sunday for rest and planning." : "Add your courses to see your weekly study hours.";
+  }
+  $("courseForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var n = $("cName").value.trim(), c = parseInt($("cCredit").value, 10);
+    if (!n || !c || c < 1) return;
+    courses.push({ n: n, c: Math.min(c, 6) }); $("cName").value = ""; save("uew-courses", courses); drawCourses();
+  });
+  drawCourses();
+  render();
+})();
+</script>
+
+</body></html>
